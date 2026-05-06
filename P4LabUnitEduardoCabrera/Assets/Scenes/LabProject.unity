@@ -577,7 +577,7 @@ MonoBehaviour:
   horinzontalInput: 0
   speed: 10
   xRange: 15
-  projectilePrefab: {fileID: 0}
+  projectilePrefab: {fileID: 6989389309187881019, guid: f594e66415fd87f4f9253126e528c9c4, type: 3}
   zMin: -1.5
   zMax: 15
   verticalInput: 0
